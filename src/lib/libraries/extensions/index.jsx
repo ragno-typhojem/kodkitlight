@@ -3,36 +3,25 @@ import {FormattedMessage} from 'react-intl';
 
 import musicIconURL from './music/music.png';
 import musicInsetIconURL from './music/music-small.svg';
-
 import penIconURL from './pen/pen.png';
 import penInsetIconURL from './pen/pen-small.svg';
-
 import videoSensingIconURL from './videoSensing/video-sensing.png';
 import videoSensingInsetIconURL from './videoSensing/video-sensing-small.svg';
-
 import faceSensingIconURL from './faceSensing/face-sensing.svg';
 import faceSensingInsetIconURL from './faceSensing/face-sensing-small.svg';
-
 import text2speechIconURL from './text2speech/text2speech.png';
 import text2speechInsetIconURL from './text2speech/text2speech-small.svg';
-
 import translateIconURL from './translate/translate.png';
 import translateInsetIconURL from './translate/translate-small.png';
-
 import makeymakeyIconURL from './makeymakey/makeymakey.png';
 import makeymakeyInsetIconURL from './makeymakey/makeymakey-small.svg';
-
-//import microbitIconURL from './microbit/microbit.png';
-//import microbitInsetIconURL from './microbit/microbit-small.svg';
-//import microbitConnectionIconURL from './microbit/microbit-illustration.svg';
-//import microbitConnectionSmallIconURL from './microbit/microbit-small.svg';
 
 import ev3IconURL from './ev3/ev3.png';
 import ev3InsetIconURL from './ev3/ev3-small.svg';
 import ev3ConnectionIconURL from './ev3/ev3-hub-illustration.svg';
 import ev3ConnectionSmallIconURL from './ev3/ev3-small.svg';
 
-import wedo2IconURL from './wedo2/wedo.png'; // TODO: Rename file names to match variable/prop names?
+import wedo2IconURL from './wedo2/wedo.png';
 import wedo2InsetIconURL from './wedo2/wedo-small.svg';
 import wedo2ConnectionIconURL from './wedo2/wedo-illustration.svg';
 import wedo2ConnectionSmallIconURL from './wedo2/wedo-small.svg';
@@ -204,38 +193,6 @@ export default [
         featured: true
     },
     {
-       /* name: 'micro:bit',
-        extensionId: 'microbit',
-        collaborator: 'micro:bit',
-        iconURL: microbitIconURL,
-        insetIconURL: microbitInsetIconURL,
-        description: (
-            <FormattedMessage
-                defaultMessage="Connect your projects with the world."
-                description="Description for the 'micro:bit' extension"
-                id="gui.extension.microbit.description"
-            />
-        ),
-        */
-        tags: ['scratch'],
-        featured: true,
-        disabled: false,
-        bluetoothRequired: true,
-        internetConnectionRequired: true,
-        launchPeripheralConnectionFlow: true,
-        useAutoScan: false,
-        connectionIconURL: boostConnectionIconURL,
-        connectionSmallIconURL: boostConnectionSmallIconURL,
-        connectingMessage: (
-            <FormattedMessage
-                defaultMessage="Connecting"
-                description="Message to help people connect to their micro:bit."
-                id="gui.extension.microbit.connectingMessage"
-            />
-        ),
-        helpLink: 'https://scratch.mit.edu/microbit'
-    },
-    {
         name: 'LEGO MINDSTORMS EV3',
         extensionId: 'ev3',
         collaborator: 'LEGO',
@@ -362,7 +319,6 @@ export default [
         helpLink: 'https://scratch.mit.edu/vernier'
     },
     {
-        // not really an extension, but it's easiest to present it as one
         name: (
             <FormattedMessage
                 defaultMessage="Custom Reporters"
@@ -389,9 +345,7 @@ export default [
                 defaultMessage="{APP_NAME} Blocks"
                 description="Name of the strange 'TurboWarp Blocks' extension"
                 id="tw.twExtension.name"
-                values={{
-                    APP_NAME
-                }}
+                values={{APP_NAME}}
             />
         ),
         extensionId: 'tw',
@@ -426,7 +380,6 @@ export default [
         ),
         tags: ['tw'],
         featured: true
-        // Not marked as incompatible with Scratch so that clicking on it doesn't show a prompt
     }
 ];
 
@@ -436,9 +389,7 @@ export const galleryLoading = {
             defaultMessage="{APP_NAME} Extension Gallery"
             description="Name of extensions.turbowarp.org in extension library"
             id="tw.extensionGallery.name"
-            values={{
-                APP_NAME
-            }}
+            values={{APP_NAME}}
         />
     ),
     href: 'https://extensions.turbowarp.org/',
@@ -446,7 +397,6 @@ export const galleryLoading = {
     iconURL: galleryIcon,
     description: (
         <FormattedMessage
-            // eslint-disable-next-line max-len
             defaultMessage="Loading extension gallery..."
             description="Appears while loading extension list from the custom extension gallery"
             id="tw.extensionGallery.loading"
@@ -462,9 +412,7 @@ export const galleryMore = {
             defaultMessage="{APP_NAME} Extension Gallery"
             description="Name of extensions.turbowarp.org in extension library"
             id="tw.extensionGallery.name"
-            values={{
-                APP_NAME
-            }}
+            values={{APP_NAME}}
         />
     ),
     href: 'https://extensions.turbowarp.org/',
@@ -472,7 +420,6 @@ export const galleryMore = {
     iconURL: galleryIcon,
     description: (
         <FormattedMessage
-            // eslint-disable-next-line max-len
             defaultMessage="Learn more about extensions at extensions.turbowarp.org."
             description="Appears after the extension list from the gallery was loaded successfully"
             id="tw.extensionGallery.more"
@@ -488,9 +435,7 @@ export const galleryError = {
             defaultMessage="{APP_NAME} Extension Gallery"
             description="Name of extensions.turbowarp.org in extension library"
             id="tw.extensionGallery.name"
-            values={{
-                APP_NAME
-            }}
+            values={{APP_NAME}}
         />
     ),
     href: 'https://extensions.turbowarp.org/',
@@ -498,7 +443,6 @@ export const galleryError = {
     iconURL: galleryIcon,
     description: (
         <FormattedMessage
-            // eslint-disable-next-line max-len
             defaultMessage="Error loading extension gallery. Visit extensions.turbowarp.org to find more extensions."
             description="Appears when an error occurred loading extension list from the custom extension gallery"
             id="tw.extensionGallery.error"
