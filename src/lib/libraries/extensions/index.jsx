@@ -22,10 +22,10 @@ import translateInsetIconURL from './translate/translate-small.png';
 import makeymakeyIconURL from './makeymakey/makeymakey.png';
 import makeymakeyInsetIconURL from './makeymakey/makeymakey-small.svg';
 
-import microbitIconURL from './microbit/microbit.png';
-import microbitInsetIconURL from './microbit/microbit-small.svg';
-import microbitConnectionIconURL from './microbit/microbit-illustration.svg';
-import microbitConnectionSmallIconURL from './microbit/microbit-small.svg';
+//import microbitIconURL from './microbit/microbit.png';
+//import microbitInsetIconURL from './microbit/microbit-small.svg';
+//import microbitConnectionIconURL from './microbit/microbit-illustration.svg';
+//import microbitConnectionSmallIconURL from './microbit/microbit-small.svg';
 
 import ev3IconURL from './ev3/ev3.png';
 import ev3InsetIconURL from './ev3/ev3-small.svg';
@@ -204,7 +204,7 @@ export default [
         featured: true
     },
     {
-        name: 'micro:bit',
+       /* name: 'micro:bit',
         extensionId: 'microbit',
         collaborator: 'micro:bit',
         iconURL: microbitIconURL,
@@ -216,6 +216,7 @@ export default [
                 id="gui.extension.microbit.description"
             />
         ),
+        */
         tags: ['scratch'],
         featured: true,
         disabled: false,
@@ -223,8 +224,8 @@ export default [
         internetConnectionRequired: true,
         launchPeripheralConnectionFlow: true,
         useAutoScan: false,
-        connectionIconURL: microbitConnectionIconURL,
-        connectionSmallIconURL: microbitConnectionSmallIconURL,
+        connectionIconURL: boostConnectionIconURL,
+        connectionSmallIconURL: boostConnectionSmallIconURL,
         connectingMessage: (
             <FormattedMessage
                 defaultMessage="Connecting"
